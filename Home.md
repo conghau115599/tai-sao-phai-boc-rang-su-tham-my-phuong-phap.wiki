@@ -1,4 +1,4 @@
-# CÓ NÊN BỌC RĂNG SỨ THẨM MỸ KHÔNG? CÁC NHA SỸ ĐÃ LỪA DỐI CHÚNG TA NHƯ THẾ NÀO?
+# 10 ĐIỀU CÁC NHA SỸ ĐÃ LỪA DỐI CHÚNG TA VỀ BỌC RĂNG SỨ NHƯ THẾ NÀO?
 
 Ngày nay, bọc răng sứ trở thành một cách hiệu quả để chỉnh hình răng, phục hồi răng sâu, sứt mẻ và tăng cường sức nhai cho hàm được nhiều khách hàng tin dùng và tín nhiệm. Vậy vì sao phải bọc răng sứ? bọc sứ có tốt không ? 
 
