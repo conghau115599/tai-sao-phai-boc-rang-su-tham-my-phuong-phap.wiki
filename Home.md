@@ -1,12 +1,14 @@
 # CÓ NÊN BỌC RĂNG SỨ THẨM MỸ KHÔNG? CÁC NHA SỸ ĐÃ LỪA DỐI CHÚNG TA NHƯ THẾ NÀO?
 
+Ngày nay, bọc răng sứ trở thành một cách hiệu quả để chỉnh hình răng, phục hồi răng sâu, sứt mẻ và tăng cường sức nhai cho hàm được nhiều khách hàng tin dùng và tín nhiệm. Vậy vì sao phải bọc răng sứ? bọc sứ có tốt không ? 
+
 ## Bọc răng sứ là như thế nào?
 
 <img class="aligncenter wp-image-7349" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/tai-sao-phai-boc-rang-su-tham-my-phuong-phap.jpg" alt="" width="621" height="353" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/tai-sao-phai-boc-rang-su-tham-my-phuong-phap.jpg 713w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/tai-sao-phai-boc-rang-su-tham-my-phuong-phap-300x171.jpg 300w" sizes="(max-width: 621px) 100vw, 621px">
 
-Đây là một trong những phương pháp phục hình cho răng cố định đem lại hiệu quả tối ưu nhất. Phương pháp này được sử dụng trong trường hợp răng bị vỡ lớn, răng bị chết tủy,tạo tính thẩm mỹ cho răng xỉn màu hoặc hỗ trợ cho việc cắm ghép Implant. Đây được coi là một kỹ thuật tiên tiến trong ngành nha khoa hiện đại, giúp hàm răng đều đẹp, trắng bóng tự nhiên trong thời gian ngắn nhất.
+Giải phẫu răng có thể chia thành hai phần cơ bản là chân răng và mão răng. Ở một người có răng khỏe mạnh, phần xương và chân răng được bao phủ bởi nướu răng. Phần nằm bên trên nướu là mão răng. Việc bọc răng sứ để phục hình răng có một phần mão răng đã bị hư tổn hoặc phục hình hoàn toàn răng bị mất. Mão sứ sẽ bọc bên ngoài răng để tạo cho răng một hình thể mới, đảm bảo bền chắc khi ăn nhai. Mão sứ được chế tạo dựa trên việc lấy dấu hàm – khớp cắn nhằm phục hình như răng thật. Chất liệu làm răng sứ kết hợp hoàn hảo với màu sắc răng tự nhiên vì có màu như ngà răng.
 
-Về mặt kỹ thuật, bọc răng sứ là kỹ thuật bác sỹ chỉ tiến hành tạo cùi răng trụ từ răng thật và lắp một thân răng sứ bên trên để vừa bảo vệ răng thật vừa phục hình chiếc răng giống như răng thật về hình dáng và màu răng. Hàm răng của bạn được bảo tồn đến mức tối đa và tạo được tính thẩm mỹ.
+Chúng ta có thể hiểu đơn giản, bọc răng sứ là việc dùng 1 mão răng sứ giả chụp lên phần trụ của răng. Nếu răng thật có thể giữ lại thì bác sĩ sẽ tiến hành mài cùi răng đó để làm trụ chụp mão sứ. Còn trường hợp bị mất cả chân răng thì cần tiến hành cấy trụ răng mới thì mới có thể bọc răng sứ.
 
 ## <a href="https://github.com/conghau115599/tai-sao-phai-boc-rang-su-tham-my-phuong-phap/wiki" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc răng sứ có tốt không? Có nên bọc răng sứ hay không? </span></a>
 
