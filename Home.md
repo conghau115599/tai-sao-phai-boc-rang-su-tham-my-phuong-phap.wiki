@@ -10,6 +10,8 @@ Giải phẫu răng có thể chia thành hai phần cơ bản là chân răng v
 
 Chúng ta có thể hiểu đơn giản, bọc răng sứ là việc dùng 1 mão răng sứ giả chụp lên phần trụ của răng. Nếu răng thật có thể giữ lại thì bác sĩ sẽ tiến hành mài cùi răng đó để làm trụ chụp mão sứ. Còn trường hợp bị mất cả chân răng thì cần tiến hành cấy trụ răng mới thì mới có thể bọc răng sứ.
 
+> ## BÀI KẾ TIẾP: <a href="http://bit.ly/boc-rang-su-co-dau-khong-co-can-lay-tuy-khong" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc Răng Sứ Xong Bị Đau Dữ Dội – Nguy Hiểm Cận Kề</span></a>
+
 ## <a href="https://github.com/conghau115599/tai-sao-phai-boc-rang-su-tham-my-phuong-phap/wiki" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc răng sứ có tốt không? Có nên bọc răng sứ hay không? </span></a>
 
 <img class="aligncenter wp-image-7340" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/tai-sao-phai-boc-rang-su-tham-my-phuong-phap-1.jpg" alt="" width="577" height="380" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/tai-sao-phai-boc-rang-su-tham-my-phuong-phap-1.jpg 744w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/tai-sao-phai-boc-rang-su-tham-my-phuong-phap-1-300x198.jpg 300w" sizes="(max-width: 577px) 100vw, 577px">
@@ -34,7 +36,6 @@ Hiện nay, răng sứ được chế tác dựa trên công nghệ thiết kế
 
 Vì được chế tác trên dây chuyền hiện đại nên răng sứ có độ bền chắc cao, tuổi thọ được kéo dài đến hàng chục năm, thậm chí có những trường hợp bọc răng sứ toàn sứ có thể tồn tại đến suốt đời nếu bệnh nhân biết cách chăm sóc răng sứ đúng cách.
 
-> ## BÀI KẾ TIẾP: <a href="http://bit.ly/boc-rang-su-co-dau-khong-co-can-lay-tuy-khong" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc Răng Sứ Xong Bị Đau Dữ Dội – Nguy Hiểm Cận Kề</span></a>
 ## Khi nào cần phải bọc răng sứ?
 
 > ## **Xem TIẾP TỤC tại đây:** <a href="https://nhakhoahollywood.vn/tai-sao-phai-boc-rang-su-tham-my-phuong-phap/" target="_blank" rel="noopener"><span style="color: #ff0000;">Tại Sao Phải Bọc Răng Sứ Thẩm Mỹ </span></a>
