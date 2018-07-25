@@ -10,7 +10,7 @@ Giải phẫu răng có thể chia thành hai phần cơ bản là chân răng v
 
 Chúng ta có thể hiểu đơn giản, bọc răng sứ là việc dùng 1 mão răng sứ giả chụp lên phần trụ của răng. Nếu răng thật có thể giữ lại thì bác sĩ sẽ tiến hành mài cùi răng đó để làm trụ chụp mão sứ. Còn trường hợp bị mất cả chân răng thì cần tiến hành cấy trụ răng mới thì mới có thể bọc răng sứ.
 
-> ## BÀI KẾ TIẾP: <a href="http://bit.ly/boc-rang-su-co-dau-khong-co-can-lay-tuy-khong" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc Răng Sứ Xong Bị Đau Dữ Dội – Nguy Hiểm Cận Kề</span></a>
+> ## BÀI KẾ TIẾP: <a href="https://www.facebook.com/kienthucnhakhoatonghop/posts/303246217083408" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc Răng Sứ Xong Bị Đau Dữ Dội – Nguy Hiểm Cận Kề</span></a>
 
 ## <a href="https://github.com/conghau115599/tai-sao-phai-boc-rang-su-tham-my-phuong-phap/wiki" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc răng sứ có tốt không? Có nên bọc răng sứ hay không? </span></a>
 
